@@ -1,0 +1,17 @@
+[
+    {
+        "id": "96a53427-29fa-4986-8db8-aa9a1e3cbba9",
+        "name": "Pen",
+        "quantity": 20,
+        "price": 2.5,
+        "submitted_at": "2026-12-24 22:35:48",
+        "updated_at": "2026-12-24 22:36:57"
+    },
+    {
+        "id": "aca6d111-e218-4ac4-bfc7-f6b2321bc025",
+        "name": "Notebook",
+        "quantity": 5,
+        "price": 4,
+        "submitted_at": "2026-12-24 22:36:22"
+    }
+]
