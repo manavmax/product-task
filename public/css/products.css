@@ -1,0 +1,17 @@
+body {
+    background-color: #f5f6f8;
+}
+
+#products-table td,
+#products-table th {
+    white-space: nowrap;
+}
+
+#products-table td:first-child {
+    white-space: normal;
+    word-break: break-word;
+}
+
+tr.is-editing > td {
+    background-color: #fff3cd !important;
+}
